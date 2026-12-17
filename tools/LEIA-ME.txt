@@ -1,0 +1,39 @@
+Geradores - Questlog Farm & Charm
+
+Requisitos: Python 3 + pip install pillow numpy
+
+1) QUESTS
+   python gerar-questlog.py <pasta_de_saida>
+   Gera <pasta_de_saida>/config/questlog/quests e chapters.
+   Para editar quests, mexa nas listas dentro do script (capitulos 1 a 8).
+
+2) IMAGENS DAS RECEITAS (resource pack)
+   Monte a pasta "dados" ao lado dos scripts:
+     dados/farm_and_charm.jar          (o .jar do Farm & Charm do seu pack)
+     dados/minecraft/textures/...      (pasta assets/minecraft/textures extraida
+                                        do .jar do Minecraft 1.21.1)
+   Rode:
+     python receitas_build_pack.py <crafting_table.png> <nome> "<saida.zip>"
+   <crafting_table.png> = fundo da bancada. Use o do Unique Bright
+   (assets/minecraft/textures/gui/container/crafting_table.png) ou o vanilla.
+   O zip gerado e um resource pack; coloque em resourcepacks/.
+
+   As imagens ficam em assets/fcquests/textures/gui/recipes/<receita>.png e
+   entram na quest assim:
+     [Passe o mouse aqui](image:fcquests:textures/gui/recipes/mincer.png:176:77)
+
+   Nomes gerados (211 imagens, todas 176x77 de GUI a 4x = 704x308):
+     <receita>.png            crafting em formato (shaped) e sem formato (shapeless, grade
+                              preenchida da esquerda para a direita)
+     pot_<receita>.png        Panela (GUI do mod; recipiente na vaga propria)
+     roaster_<receita>.png    Assadeira
+     oven_<receita>.png       Forno (carvao na vaga de combustivel)
+     bowl_<receita>.png       Tigela de mistura
+     board_<receita>.png      Tabua de corte (cutting_board e cutting_board_assembly;
+                              se o nome repetir, vale o assembly)
+     mincer_<receita>.png     Moedor
+     silo_<receita>.png       Silo (secagem)
+   Tags usam um item representativo (ver TAG_ICON em receitas_render.py), ex.:
+   milk = balde de leite, water_bottles = balde de agua, cabbage = alface.
+   pot/roaster/oven usam as texturas pot_gui/roaster_gui/stove_gui do proprio jar;
+   bowl/board/mincer/silo usam o fundo da bancada passado como argumento.
