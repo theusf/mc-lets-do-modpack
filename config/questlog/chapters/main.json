@@ -1,0 +1,9 @@
+{
+  "name": "1. Estabelecendo",
+  "icon": {
+    "item": "minecraft:chest"
+  },
+  "order": 1,
+  "default_chapter": true,
+  "hidden": false
+}

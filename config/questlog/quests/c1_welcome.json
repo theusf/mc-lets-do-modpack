@@ -1,0 +1,25 @@
+{
+  "title": "Bem-vindo à Fazenda",
+  "description": "A meta deste pack é uma fazenda e uma cozinha completas com o Farm & Charm.\n\nAs estações do mod pedem muito recurso, então os primeiros capítulos são sobre juntar estoque.\n\nAs metas de itens contam o que está no seu inventário: segure os itens na hora de completar.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:book"
+  },
+  "chapter": "questlog:main",
+  "sort_order": 0,
+  "requirements": [],
+  "objectives": [
+    {
+      "type": "questlog:read",
+      "name": "Ler esta quest",
+      "required_amount": 1
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bread",
+      "count": 16
+    }
+  ]
+}

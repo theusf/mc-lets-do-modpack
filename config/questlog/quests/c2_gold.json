@@ -1,0 +1,37 @@
+{
+  "title": "Ouro",
+  "description": "Ouro vira cenouras douradas e maçãs douradas, ótimas para criar animais e sobreviver.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:gold_ingot"
+  },
+  "chapter": "questlog:mineracao",
+  "sort_order": 2,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_copper"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 32 lingotes de ouro",
+      "required_amount": 32,
+      "item": "minecraft:gold_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:golden_apple",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

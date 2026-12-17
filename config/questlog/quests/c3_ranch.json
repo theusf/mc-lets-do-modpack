@@ -1,0 +1,60 @@
+{
+  "title": "Rancho",
+  "description": "Monte cercados grandes para cada animal. Os pratos do mod usam carne, leite, ovos e lã.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:lead"
+  },
+  "chapter": "questlog:terra",
+  "sort_order": 3,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_sugar"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:entity_breed",
+      "name": "Reproduzir 6 vacas",
+      "required_amount": 6,
+      "entity": "minecraft:cow"
+    },
+    {
+      "type": "questlog:entity_breed",
+      "name": "Reproduzir 6 porcos",
+      "required_amount": 6,
+      "entity": "minecraft:pig"
+    },
+    {
+      "type": "questlog:entity_breed",
+      "name": "Reproduzir 6 galinhas",
+      "required_amount": 6,
+      "entity": "minecraft:chicken"
+    },
+    {
+      "type": "questlog:entity_breed",
+      "name": "Reproduzir 6 ovelhas",
+      "required_amount": 6,
+      "entity": "minecraft:sheep"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:lead",
+      "count": 4
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:golden_carrot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 400,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

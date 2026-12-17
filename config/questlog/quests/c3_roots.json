@@ -1,0 +1,49 @@
+{
+  "title": "Horta de Raízes",
+  "description": "Cenoura, batata e beterraba entram em quase todos os pratos assados do Farm & Charm.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:carrot"
+  },
+  "chapter": "questlog:terra",
+  "sort_order": 1,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_wheat"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 pack de cenouras",
+      "required_amount": 64,
+      "item": "minecraft:carrot"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 pack de batatas",
+      "required_amount": 64,
+      "item": "minecraft:potato"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "32 beterrabas",
+      "required_amount": 32,
+      "item": "minecraft:beetroot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone_meal",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

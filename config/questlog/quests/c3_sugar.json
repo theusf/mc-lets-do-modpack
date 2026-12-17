@@ -1,0 +1,32 @@
+{
+  "title": "Canavial",
+  "description": "Açúcar entra na sopa de tomate, no bolo de morango e no fermento (Yeast).",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:sugar_cane"
+  },
+  "chapter": "questlog:terra",
+  "sort_order": 2,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_roots"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 1 pack de cana-de-açúcar",
+      "required_amount": 64,
+      "item": "minecraft:sugar_cane"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

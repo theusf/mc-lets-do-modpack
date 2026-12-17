@@ -1,0 +1,9 @@
+{
+  "name": "2. Mineração Pesada",
+  "icon": {
+    "item": "minecraft:iron_pickaxe"
+  },
+  "order": 2,
+  "default_chapter": false,
+  "hidden": false
+}

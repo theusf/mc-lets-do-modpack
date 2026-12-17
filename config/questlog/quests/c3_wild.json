@@ -1,0 +1,89 @@
+{
+  "title": "Colheita Selvagem",
+  "description": "Colete as plantas selvagens do Farm & Charm. Elas são a semente de toda a cozinha do mod.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:barley"
+  },
+  "chapter": "questlog:terra",
+  "sort_order": 11,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_explore"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "16 cevadas",
+      "required_amount": 16,
+      "item": "farm_and_charm:barley"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "16 aveias",
+      "required_amount": 16,
+      "item": "farm_and_charm:oat"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 milhos",
+      "required_amount": 8,
+      "item": "farm_and_charm:corn"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 tomates",
+      "required_amount": 8,
+      "item": "farm_and_charm:tomato"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 cebolas",
+      "required_amount": 8,
+      "item": "farm_and_charm:onion"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 alfaces",
+      "required_amount": 8,
+      "item": "farm_and_charm:lettuce"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 morangos",
+      "required_amount": 8,
+      "item": "farm_and_charm:strawberry"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:bone_meal",
+          "count": 64
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:golden_carrot",
+          "count": 24
+        }
+      ]
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

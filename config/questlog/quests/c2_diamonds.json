@@ -1,0 +1,32 @@
+{
+  "title": "Diamantes",
+  "description": "Diamantes ficam bem fundo, perto do nível de lava. O Farm & Charm também tem o Cleaver de Diamante.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:diamond"
+  },
+  "chapter": "questlog:mineracao",
+  "sort_order": 4,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_redstone_lapis"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 10 diamantes",
+      "required_amount": 10,
+      "item": "minecraft:diamond"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 400,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

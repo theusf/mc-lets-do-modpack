@@ -1,0 +1,32 @@
+{
+  "title": "Cobre para o Silo",
+  "description": "O Silo de Cobre do Farm & Charm usa 8 lingotes de cobre em volta de um Silo de madeira. Silos secam grãos e fazem Fertilizer.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:copper_ingot"
+  },
+  "chapter": "questlog:mineracao",
+  "sort_order": 1,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_iron1"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 1 pack de lingotes de cobre",
+      "required_amount": 64,
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

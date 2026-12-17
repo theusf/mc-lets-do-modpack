@@ -1,0 +1,43 @@
+{
+  "title": "O Segredo do Mincer",
+  "description": "O Mincer do Farm & Charm moe minério e rende mais: 1 bloco de minério de ferro vira 3 raw iron, e cobre, ouro, redstone e lápis também rendem mais.\n\n[Passe o mouse aqui para ver a receita do Mincer](image:fcquests:textures/gui/recipes/mincer.png:176:77)\n\nColoque o minério e segure o botão direito para girar a manivela.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:mincer"
+  },
+  "chapter": "questlog:mineracao",
+  "sort_order": 6,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_silk"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_craft",
+      "name": "Fabricar o Mincer",
+      "required_amount": 1,
+      "item": "farm_and_charm:mincer"
+    },
+    {
+      "type": "questlog:block_interact",
+      "name": "Usar o Mincer",
+      "required_amount": 1,
+      "block": "farm_and_charm:mincer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:iron_ingot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

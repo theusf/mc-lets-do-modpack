@@ -1,0 +1,53 @@
+{
+  "title": "Reserva de Ferro",
+  "description": "Use o Mincer com minério pego por Toque Suave e dobre sua produção de ferro.\n\nOs lingotes precisam estar no inventário ao mesmo tempo.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:iron_block"
+  },
+  "chapter": "questlog:mineracao",
+  "sort_order": 7,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_mincer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Ter 2 packs de lingotes de ferro no inventário",
+      "required_amount": 128,
+      "item": "minecraft:iron_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "minecraft:iron_block",
+          "count": 4
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:diamond",
+          "count": 3
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:golden_apple",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

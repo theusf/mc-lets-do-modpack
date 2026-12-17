@@ -1,0 +1,43 @@
+{
+  "title": "Redstone e Lápis",
+  "description": "Lápis vai para os encantamentos. Redstone serve para automatizar a fazenda depois.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:redstone"
+  },
+  "chapter": "questlog:mineracao",
+  "sort_order": 3,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_gold"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 1 pack de redstone",
+      "required_amount": 64,
+      "item": "minecraft:redstone"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 32 lápis-lazúli",
+      "required_amount": 32,
+      "item": "minecraft:lapis_lazuli"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:experience_bottle",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

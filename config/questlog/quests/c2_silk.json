@@ -1,0 +1,37 @@
+{
+  "title": "Toque Suave",
+  "description": "Encante uma picareta com Toque Suave (Silk Touch) na mesa de encantamento. Livro na bigorna não conta. Com ela você pega o bloco de minério inteiro, e isso vai valer muito no próximo passo.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:enchanted_book"
+  },
+  "chapter": "questlog:mineracao",
+  "sort_order": 5,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_diamonds"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:enchant",
+      "name": "Encantar com Toque Suave",
+      "required_amount": 1,
+      "enchantment": "minecraft:silk_touch"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:lapis_lazuli",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Combustível",
+  "description": "O Stove queima carvão como uma fornalha. Junte bastante: você vai cozinhar muito.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:coal"
+  },
+  "chapter": "questlog:main",
+  "sort_order": 3,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c1_stone"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 2 packs de carvão",
+      "required_amount": 128,
+      "item": "minecraft:coal"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:torch",
+      "count": 64
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Despensa de Carne",
+  "description": "Comida pronta para as longas sessões de mineração do próximo capítulo.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:cooked_beef"
+  },
+  "chapter": "questlog:main",
+  "sort_order": 4,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c1_coal"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Juntar 1 pack de carne cozida (qualquer tipo)",
+      "required_amount": 1,
+      "objectives": [
+        {
+          "type": "questlog:item_obtain",
+          "name": "64 bifes",
+          "required_amount": 64,
+          "item": "minecraft:cooked_beef"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "name": "64 costeletas",
+          "required_amount": 64,
+          "item": "minecraft:cooked_porkchop"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "name": "64 frangos assados",
+          "required_amount": 64,
+          "item": "minecraft:cooked_chicken"
+        },
+        {
+          "type": "questlog:item_obtain",
+          "name": "64 carneiros assados",
+          "required_amount": 64,
+          "item": "minecraft:cooked_mutton"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:golden_carrot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

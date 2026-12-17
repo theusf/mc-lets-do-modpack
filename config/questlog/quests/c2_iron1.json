@@ -1,0 +1,37 @@
+{
+  "title": "Um Pack de Ferro",
+  "description": "Ferro é o recurso mais importante do Farm & Charm: quase toda estação de cozinha usa. A cozinha completa pede uns 17 lingotes, fora ferramentas e máquinas.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:iron_ingot"
+  },
+  "chapter": "questlog:mineracao",
+  "sort_order": 0,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c1_storage"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 1 pack de lingotes de ferro",
+      "required_amount": 64,
+      "item": "minecraft:iron_ingot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

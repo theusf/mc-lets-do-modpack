@@ -1,0 +1,9 @@
+{
+  "name": "3. Terra e Criação",
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "order": 3,
+  "default_chapter": false,
+  "hidden": false
+}

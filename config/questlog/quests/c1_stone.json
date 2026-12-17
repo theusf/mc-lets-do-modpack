@@ -1,0 +1,43 @@
+{
+  "title": "Pedreira",
+  "description": "Pedra vira fornalhas, caminhos e a base da sua casa. O Stove do Farm & Charm também pede tijolos, então guarde argila quando achar.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:cobblestone"
+  },
+  "chapter": "questlog:main",
+  "sort_order": 2,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c1_wood"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 4 packs de pedregulho",
+      "required_amount": 256,
+      "item": "minecraft:cobblestone"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "Obter 32 bolas de argila",
+      "required_amount": 32,
+      "item": "minecraft:clay_ball"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bricks",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 150,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

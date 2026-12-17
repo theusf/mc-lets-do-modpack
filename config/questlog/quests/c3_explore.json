@@ -1,0 +1,61 @@
+{
+  "title": "Expedição pelos Biomas",
+  "description": "O Farm & Charm espalha plantas selvagens por biomas diferentes:\n- Planície e savana: cevada, tomate e milho.\n- Meadow e taiga: aveia.\n- Floresta e pântano: urtiga e ribwort.\nProcure também os Campos Abandonados, plantações antigas cheias de colheita.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:compass"
+  },
+  "chapter": "questlog:terra",
+  "sort_order": 10,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_wheat"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:visit_biome",
+      "name": "Visitar uma planície",
+      "required_amount": 1,
+      "biome": "minecraft:plains"
+    },
+    {
+      "type": "questlog:visit_biome",
+      "name": "Visitar uma savana",
+      "required_amount": 1,
+      "biome": "minecraft:savanna"
+    },
+    {
+      "type": "questlog:visit_biome",
+      "name": "Visitar um meadow",
+      "required_amount": 1,
+      "biome": "minecraft:meadow"
+    },
+    {
+      "type": "questlog:visit_biome",
+      "name": "Visitar uma taiga",
+      "required_amount": 1,
+      "biome": "minecraft:taiga"
+    },
+    {
+      "type": "questlog:visit_biome",
+      "name": "Visitar um pântano",
+      "required_amount": 1,
+      "biome": "minecraft:swamp"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:spyglass",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

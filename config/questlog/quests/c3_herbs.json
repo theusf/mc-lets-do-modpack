@@ -1,0 +1,43 @@
+{
+  "title": "Ervas Medicinais",
+  "description": "Urtiga e ribwort viram chás no Cooking Pot: urtiga cura na hora e ribwort dá regeneração.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:wild_nettle"
+  },
+  "chapter": "questlog:terra",
+  "sort_order": 12,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_wild"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 urtigas",
+      "required_amount": 8,
+      "item": "farm_and_charm:wild_nettle"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 ribworts",
+      "required_amount": 8,
+      "item": "farm_and_charm:wild_ribwort"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:glass_bottle",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

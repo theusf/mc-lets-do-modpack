@@ -1,0 +1,37 @@
+{
+  "title": "Campo de Trigo",
+  "description": "Trigo vira farinha no Mincer, ração de galinha e pão. Plante grande.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:wheat"
+  },
+  "chapter": "questlog:terra",
+  "sort_order": 0,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c1_storage"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Colher 3 packs de trigo",
+      "required_amount": 192,
+      "item": "minecraft:wheat"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:hay_block",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

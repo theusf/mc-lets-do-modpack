@@ -1,0 +1,66 @@
+{
+  "title": "Armazém",
+  "description": "Uma fazenda grande precisa de organização. Monte um armazém com baús ou barris.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:barrel"
+  },
+  "chapter": "questlog:main",
+  "sort_order": 5,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c1_food"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:or",
+      "name": "Colocar 16 baús ou barris",
+      "required_amount": 1,
+      "objectives": [
+        {
+          "type": "questlog:block_place",
+          "name": "16 baús",
+          "required_amount": 16,
+          "block": "minecraft:chest"
+        },
+        {
+          "type": "questlog:block_place",
+          "name": "16 barris",
+          "required_amount": 16,
+          "block": "minecraft:barrel"
+        }
+      ]
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "minecraft:iron_ingot",
+          "count": 16
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:hopper",
+          "count": 4
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:name_tag",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}
