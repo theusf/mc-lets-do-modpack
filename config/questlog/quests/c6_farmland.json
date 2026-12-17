@@ -1,0 +1,37 @@
+{
+  "title": "Canteiro Premium",
+  "description": "Com a enxada, a Fertilized Soil vira Fertilized Farmland: a terra que não é pisoteada.\n\nComo fazer:\n1. Coloque uma Fertilized Soil nova no chão, em que você ainda não usou o Pitchfork: ela precisa estar cheia.\n2. Clique com qualquer enxada na Fertilized Soil. A conquista To Hoe or Not to Hoe conta ao usar a enxada nela.\n3. Pronto: Fertilized Farmland não é pisoteada e deixa o plantio tranquilo.\n\nIngredientes:\n- Se faltar Fertilized Soil, faça outra: 9 Fertilizer.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "minecraft:iron_hoe"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 3,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_soil"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Usar uma enxada na Fertilized Soil (To Hoe or Not to Hoe)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/use_hoe_on_fertilized_soil"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:fertilized_soil",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

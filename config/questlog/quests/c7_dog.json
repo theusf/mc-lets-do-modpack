@@ -1,0 +1,43 @@
+{
+  "title": "Melhor Amigo",
+  "description": "Dog Food dá ataque e resistência a empurrão por 3 minutos, e doma o lobo de primeira.\n\nComo fazer:\n1. Dog Food na Cutting Board: coloque Cooked Beef, Beef cru e um Bone, e por último o Paper (finalizador). Clique de mão vazia. Saem 4.\n2. Procure um lobo (taigas). Com a Dog Food na mão, clique nele: ele doma na primeira.\n3. Domar só conta depois que esta missão é desbloqueada.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Dog Food: 1 Cooked Beef + 1 Beef cru + 1 Bone + 1 Paper = 4\n\n[Receita: Dog Food](image:fcquests:textures/gui/recipes/board_dog_food.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:dog_food"
+  },
+  "chapter": "questlog:animais",
+  "sort_order": 4,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c7_troughs"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "4 Dog Food",
+      "required_amount": 4,
+      "item": "farm_and_charm:dog_food"
+    },
+    {
+      "type": "questlog:entity_tame",
+      "name": "Domar 1 lobo",
+      "required_amount": 1,
+      "entity": "minecraft:wolf"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:name_tag",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

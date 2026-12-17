@@ -1,0 +1,55 @@
+{
+  "title": "Açougue da Fazenda",
+  "description": "Carne crua cortada rende ingredientes que viram pratos: ninguém aqui desperdiça um porquinho (quase ninguém).\n\nComo fazer:\n1. Lembrete: coloque o Cleaver na Cutting Board e segure o botão direito com o ingrediente para cortar.\n2. Porkchop vira 2 Bacon, Beef vira 1 Minced Beef, Chicken vira 3 Chicken Parts (e ainda cai uma pena) e Mutton vira 1 Lamb Ham.\n3. Para os números: 4 Porkchops dão os 8 Bacon, 8 Beef dão os 8 Minced Beef, 3 Chickens dão os 9 Chicken Parts e 4 Mutton dão os 4 Lamb Ham.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Bacon: 1 Porkchop = 2 Bacon\n- Minced Beef: 1 Beef = 1\n- Chicken Parts: 1 Chicken = 3\n- Lamb Ham: 1 Mutton = 1\n\n[Receita: Bacon](image:fcquests:textures/gui/recipes/board_bacon.png:176:77)\n[Receita: Minced Beef](image:fcquests:textures/gui/recipes/board_minced_beef.png:176:77)\n[Receita: Chicken Parts](image:fcquests:textures/gui/recipes/board_chicken_parts.png:176:77)\n[Receita: Lamb Ham](image:fcquests:textures/gui/recipes/board_lamb_ham.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:minced_beef"
+  },
+  "chapter": "questlog:cozinha",
+  "sort_order": 1,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_board"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 Bacon",
+      "required_amount": 8,
+      "item": "farm_and_charm:bacon"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 Minced Beef",
+      "required_amount": 8,
+      "item": "farm_and_charm:minced_beef"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "9 Chicken Parts",
+      "required_amount": 9,
+      "item": "farm_and_charm:chicken_parts"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "4 Lamb Ham",
+      "required_amount": 4,
+      "item": "farm_and_charm:lamb_ham"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:campfire",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

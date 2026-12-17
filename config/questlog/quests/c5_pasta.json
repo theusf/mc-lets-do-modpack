@@ -1,0 +1,49 @@
+{
+  "title": "Domingo de Macarrão",
+  "description": "Massa fresca vira macarrão e frango assado no Stove. Cuidado que dá fome.\n\nComo fazer:\n1. Raw Pasta na Cutting Board: com o Cleaver cravado nela, segure o botão direito com 1 Dough na mão para cortar. Saem 2 Raw Pasta.\n2. Raw Pasta no Mincer: clique com a Dough e segure o botão direito para girar a manivela. Também saem 2.\n3. Lembrete: o Stove leva até 3 ingredientes mais combustível e termina cada prato em uns 12 s.\n4. Os pratos: ponha os ingredientes e o combustível no Stove e espere uns 12 s.\n5. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Raw Pasta: 1 Dough = 2\n- Pasta with Onion Sauce: 2 Onion + 1 Raw Pasta = 4\n- Roasted Chicken: 1 Raw Pasta + 1 Chicken Parts + 1 Carrot = 3\n\n[Receita: Raw Pasta (Cutting Board)](image:fcquests:textures/gui/recipes/board_raw_pasta.png:176:77)\n[Receita: Raw Pasta (Mincer)](image:fcquests:textures/gui/recipes/mincer_raw_pasta.png:176:77)\n[Receita: Pasta with Onion Sauce](image:fcquests:textures/gui/recipes/oven_pasta_with_onion_sauce.png:176:77)\n[Receita: Roasted Chicken](image:fcquests:textures/gui/recipes/oven_roasted_chicken.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:raw_pasta"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 9,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_bread"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 Raw Pasta",
+      "required_amount": 8,
+      "item": "farm_and_charm:raw_pasta"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "4 Pasta with Onion Sauce",
+      "required_amount": 4,
+      "item": "farm_and_charm:pasta_with_onion_sauce"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "3 Roasted Chicken",
+      "required_amount": 3,
+      "item": "farm_and_charm:roasted_chicken"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:onion",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

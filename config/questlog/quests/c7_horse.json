@@ -1,0 +1,43 @@
+{
+  "title": "Puro-Sangue",
+  "description": "Horse Fodder dá velocidade e pulo por 5 minutos e doma o cavalo de primeira. Um cavalo domado também puxa o Plow, o Seeder e o Supply Cart.\n\nComo fazer:\n1. Horse Fodder na Cutting Board: coloque Wheat, Apple e Carrot e clique de mão vazia. Sai 1 por vez.\n2. Procure um cavalo (planícies). Com a Horse Fodder na mão, clique nele.\n3. Domar só conta depois que esta missão é desbloqueada.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Horse Fodder: 1 Wheat + 1 Apple + 1 Carrot = 1\n\n[Receita: Horse Fodder](image:fcquests:textures/gui/recipes/board_horse_fodder.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:horse_fodder"
+  },
+  "chapter": "questlog:animais",
+  "sort_order": 7,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c7_troughs"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "4 Horse Fodder",
+      "required_amount": 4,
+      "item": "farm_and_charm:horse_fodder"
+    },
+    {
+      "type": "questlog:entity_tame",
+      "name": "Domar 1 cavalo",
+      "required_amount": 1,
+      "entity": "minecraft:horse"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:saddle",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

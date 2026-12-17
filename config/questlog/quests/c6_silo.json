@@ -1,0 +1,47 @@
+{
+  "title": "Torre de Secagem",
+  "description": "O Silo seca coisas e rende Fertilizer, que deixa a plantação mais forte. Pense nele como uma secadora gigante.\n\nComo fazer:\n1. Faça os Wooden Silo na bancada (9 tábuas rendem 2) e junte os blocos: a torre vai até 3x3x9.\n2. Com o item na mão (ex.: Bone Meal), clique com o botão direito no silo para encher. Olhe para ele para ver o quanto tem dentro.\n3. Espere secar e abra a escotilha do silo para os itens saírem. Fechada, ela guarda tudo lá dentro, e a secagem continua.\n4. Bone Meal ou carne podre (Rotten Flesh) viram Fertilizer. Rotten Flesh também pode ser moída no Mincer.\n5. Colocar o bloco só conta depois que esta missão é desbloqueada. Se já tinha colocado antes, quebre e coloque de novo.\n6. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Fertilizer: 1 Bone Meal (no Silo) = 1 Fertilizer\n\n[Receita: Wooden Silo](image:fcquests:textures/gui/recipes/silo_wood.png:176:77)\n[Receita: Fertilizer (Silo)](image:fcquests:textures/gui/recipes/silo_fertilizer_from_bone_meal.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:silo_wood"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 0,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_wild"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_iron1"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "name": "Colocar 6 Wooden Silo",
+      "required_amount": 6,
+      "block": "farm_and_charm:silo_wood"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "16 Fertilizer",
+      "required_amount": 16,
+      "item": "farm_and_charm:fertilizer"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone_meal",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

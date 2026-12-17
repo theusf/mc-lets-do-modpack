@@ -1,0 +1,46 @@
+{
+  "title": "Pote com Nome",
+  "description": "O Pet Bowl guarda ração e um Name Tag dá nome ao pote. Pets comem por volta do meio-dia e do fim da tarde.\n\nComo fazer:\n1. Faça o Pet Bowl (2 gravetos e 1 laje) e coloque no chão.\n2. Clique com a Dog Food ou Cat Food para colocar a ração.\n3. Clique com um Name Tag para dar nome ao pote. Depois, agache + botão direito no pote abre a tela dele.\n4. Colocar o bloco só conta depois que esta missão é desbloqueada. Se já tinha colocado antes, quebre e coloque de novo.\n\nIngredientes:\n- Pet Bowl: 2 gravetos + 1 laje de madeira\n\n[Receita: Pet Bowl](image:fcquests:textures/gui/recipes/pet_bowl.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:pet_bowl"
+  },
+  "chapter": "questlog:animais",
+  "sort_order": 6,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c7_dog"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c7_cat"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "name": "Colocar 2 Pet Bowl",
+      "required_amount": 2,
+      "block": "farm_and_charm:pet_bowl"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:dog_food_bag",
+      "count": 1
+    },
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:cat_food_bag",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

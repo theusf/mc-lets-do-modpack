@@ -1,0 +1,69 @@
+{
+  "title": "Legumes Gigantes",
+  "description": "Cebola e alface plantadas perto do Water Sprinkler podem virar gigantes. Só essas duas.\n\nComo fazer:\n1. Plante cebola e alface coladas no Water Sprinkler. Usar Compost (botão direito) nas que já estão grandes dá chance de ficarem gigantes.\n2. Compost: junte 4 Fertilizer na bancada (2x2) ou na Cutting Board (coloque os 4 e clique de mão vazia). Cada Compost tem 10 usos.\n3. Colha 64 de cada. As gigantes rendem mais, mas as normais também contam.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Compost: 4 Fertilizer\n\n[Receita: Compost](image:fcquests:textures/gui/recipes/compost.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:onion"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 5,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_water"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_soil"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "4 Compost",
+      "required_amount": 4,
+      "item": "farm_and_charm:compost"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "64 Onion",
+      "required_amount": 64,
+      "item": "farm_and_charm:onion"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "64 Lettuce",
+      "required_amount": 64,
+      "item": "farm_and_charm:lettuce"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "farm_and_charm:compost",
+          "count": 8
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:golden_apple",
+          "count": 2
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:diamond",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 450,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

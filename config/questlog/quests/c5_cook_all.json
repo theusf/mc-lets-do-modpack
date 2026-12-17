@@ -1,0 +1,41 @@
+{
+  "title": "Mestre da Panela",
+  "description": "A conquista Culinary Conqueror pede todos os pratos do Cooking Pot, feitos pelo menos uma vez. Quase todos você já fez nas missões anteriores.\n\nComo fazer:\n1. Faça cada prato abaixo no Cooking Pot.\n2. A conquista conta o que você já fez. Se faltar algum, repita a receita.\n3. Os 10 pratos: Barley Soup, Corn Grits, Goulash, Nettle Tea, Onion Soup, Potato Soup, Ribwort Tea, Simple Tomato Soup, Strawberry Tea e Yeast.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:goulash"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 3,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_tea"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_goulash"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Fazer todos os pratos do Cooking Pot (Culinary Conqueror)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/cook_everything"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:diamond",
+      "count": 3
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 800,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

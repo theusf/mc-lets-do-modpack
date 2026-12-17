@@ -1,0 +1,43 @@
+{
+  "title": "Braço Forte",
+  "description": "O Crafting Bowl é a tigela de mexer: manteiga, massa e saladas saem daqui. É treino de bíceps com direito a xp.\n\nComo fazer:\n1. Faça o Crafting Bowl (5 lajes de madeira, 1 lingote de ferro e 1 graveto) e coloque no chão.\n2. Clique no bowl com os ingredientes na mão (até 4 ao todo).\n3. Com a mão vazia, segure o botão direito para mexer. Mexendo firme leva uns 8 s.\n4. Pegue o resultado.\n5. A Butter sai de 1 balde de leite: mexa e você recebe 4. Com 8 Butter você já tem a meta (2 baldes de leite).\n6. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Butter: 1 balde de leite = 4 Butter (o balde de leite vem do capítulo 3).\n\n[Receita: Crafting Bowl](image:fcquests:textures/gui/recipes/crafting_bowl.png:176:77)\n[Receita: Butter](image:fcquests:textures/gui/recipes/bowl_butter.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:crafting_bowl"
+  },
+  "chapter": "questlog:cozinha",
+  "sort_order": 4,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_board"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Crafting Bowl",
+      "required_amount": 1,
+      "item": "farm_and_charm:crafting_bowl"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 Butter",
+      "required_amount": 8,
+      "item": "farm_and_charm:butter"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bucket",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

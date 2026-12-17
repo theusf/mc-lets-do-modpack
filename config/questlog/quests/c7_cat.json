@@ -1,0 +1,43 @@
+{
+  "title": "Dono da Casa",
+  "description": "Cat Food aumenta a chance de domar. Gatos desconfiados deixam de fugir com a ração na sua mão.\n\nComo fazer:\n1. Cat Food na Cutting Board: coloque Raw Fish, Raw Chicken e Cooked Beef, e por último o Paper. Clique de mão vazia. Saem 6.\n2. Procure um gato (vilas). Com a Cat Food na mão, ele para de fugir. Clique nele: cada vez tem 1 chance em 3 de domar.\n3. Domar só conta depois que esta missão é desbloqueada.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Cat Food: 1 peixe cru + 1 frango cru + 1 Cooked Beef + 1 Paper = 6\n\n[Receita: Cat Food](image:fcquests:textures/gui/recipes/board_cat_food.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:cat_food"
+  },
+  "chapter": "questlog:animais",
+  "sort_order": 5,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c7_troughs"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "6 Cat Food",
+      "required_amount": 6,
+      "item": "farm_and_charm:cat_food"
+    },
+    {
+      "type": "questlog:entity_tame",
+      "name": "Domar 1 gato",
+      "required_amount": 1,
+      "entity": "minecraft:cat"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:name_tag",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

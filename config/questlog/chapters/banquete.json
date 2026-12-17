@@ -1,0 +1,9 @@
+{
+  "name": "8. Banquete",
+  "icon": {
+    "item": "farm_and_charm:farmers_breakfast"
+  },
+  "order": 8,
+  "default_chapter": false,
+  "hidden": false
+}

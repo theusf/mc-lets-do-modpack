@@ -1,0 +1,43 @@
+{
+  "title": "Tomateiro na Corda",
+  "description": "A Rope, presa em cercas, sustenta o tomateiro.\n\nComo fazer:\n1. Rope na bancada: barbante, cevada, barbante em linha. Saem 6.\n2. Na Cutting Board: coloque barbante, Barley, barbante nessa ordem e clique de mão vazia.\n3. Plante o tomate e ponha a Rope acima dele, presa em uma cerca ou bloco sólido (sem apoio ela cai). O tomateiro sobe por ela.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Rope: 1 String + 1 Barley + 1 String = 6\n\n[Receita: Rope](image:fcquests:textures/gui/recipes/rope.png:176:77)\n[Receita: Rope (Cutting Board)](image:fcquests:textures/gui/recipes/board_rope.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:rope"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 6,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_water"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "12 Rope",
+      "required_amount": 12,
+      "item": "farm_and_charm:rope"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "64 Tomato",
+      "required_amount": 64,
+      "item": "farm_and_charm:tomato"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:lantern",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

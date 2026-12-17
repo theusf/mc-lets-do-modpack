@@ -1,0 +1,43 @@
+{
+  "title": "Palácio das Galinhas",
+  "description": "O Chicken Coop abriga 3 galinhas e até 9 ovos. Clique nele para recolher tudo de uma vez.\n\nComo fazer:\n1. Faça o Chicken Coop (3 lingotes de ferro, 2 lajes de madeira e 1 Chicken Nest) e coloque no chão.\n2. As galinhas próximas entram sozinhas, ou você leva uma até lá na corda (Lead).\n3. Clique no coop para pegar todos os ovos.\n4. A conquista Cluckingham Palace conta ao colocar o Coop. Para soltar as galinhas, use o Pitchfork.\n5. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Chicken Coop: 3 lingotes de ferro + 2 lajes de madeira + 1 Chicken Nest\n\n[Receita: Chicken Coop](image:fcquests:textures/gui/recipes/chicken_coop.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:chicken_coop"
+  },
+  "chapter": "questlog:animais",
+  "sort_order": 2,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c7_nest"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Colocar o Chicken Coop (Cluckingham Palace)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/place_chicken_coop"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "48 ovos",
+      "required_amount": 48,
+      "item": "minecraft:egg"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:feather",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

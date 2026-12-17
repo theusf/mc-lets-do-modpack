@@ -1,0 +1,9 @@
+{
+  "name": "5. Panela, Assadeira e Forno",
+  "icon": {
+    "item": "farm_and_charm:roaster"
+  },
+  "order": 5,
+  "default_chapter": false,
+  "hidden": false
+}

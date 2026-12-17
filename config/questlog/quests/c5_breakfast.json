@@ -1,0 +1,49 @@
+{
+  "title": "Café Reforçado",
+  "description": "Bacon com ovos, panquecas e aveia: o café que põe o fazendeiro de pé antes do galo.\n\nComo fazer:\n1. Lembrete: o Roaster fica em cima de um Stove aceso, leva até 6 ingredientes e uma tigela, e demora 45 s.\n2. Bacon with Eggs e Oat Pancake saem do Roaster com 1 tigela. Oatmeal with Strawberries sai do Crafting Bowl.\n3. Para a aveia, ponha leite (balde), Oat e Strawberry no bowl e mexa de mão vazia por uns 8 s.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Bacon with Eggs: 2 Bacon + 2 ovos + 1 Butter + tigela = 3\n- Oat Pancake: 3 Oat + 1 Dough + 1 Butter + 1 Strawberry + tigela = 3\n- Oatmeal with Strawberries (Crafting Bowl): 1 balde de leite + 1 Oat + 1 Strawberry = 2\n\n[Receita: Bacon with Eggs](image:fcquests:textures/gui/recipes/roaster_bacon_with_eggs.png:176:77)\n[Receita: Oat Pancake](image:fcquests:textures/gui/recipes/roaster_oat_pancake.png:176:77)\n[Receita: Oatmeal with Strawberries](image:fcquests:textures/gui/recipes/bowl_oatmeal_with_strawberries.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:bacon_with_eggs"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 5,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_roaster"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "3 Bacon with Eggs",
+      "required_amount": 3,
+      "item": "farm_and_charm:bacon_with_eggs"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "3 Oat Pancake",
+      "required_amount": 3,
+      "item": "farm_and_charm:oat_pancake"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Oatmeal with Strawberries",
+      "required_amount": 2,
+      "item": "farm_and_charm:oatmeal_with_strawberries"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:strawberry",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

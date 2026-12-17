@@ -1,0 +1,47 @@
+{
+  "title": "Primeiros Assados",
+  "description": "Dois pratos simples no Stove para estrear a cozinha. Cheiro de milho assado é a melhor propaganda.\n\nComo fazer:\n1. Lembrete: o Stove leva até 3 ingredientes mais combustível e termina cada prato em uns 12 s.\n2. Ponha carvão e os ingredientes de um prato no Stove e espere uns 12 s.\n3. Pegue o prato. A experiência vem junto.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Roasted Corn: 2 Corn + 1 Butter\n- Stuffed Chicken: 1 Onion + 1 Chicken (cru, inteira) + 1 Carrot\n- Os Corn e Onion vêm da Colheita Selvagem ou da sua plantação.\n\n[Receita: Roasted Corn](image:fcquests:textures/gui/recipes/oven_roasted_corn.png:176:77)\n[Receita: Stuffed Chicken](image:fcquests:textures/gui/recipes/oven_stuffed_chicken.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:roasted_corn"
+  },
+  "chapter": "questlog:cozinha",
+  "sort_order": 5,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_stove"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_bowl"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Roasted Corn",
+      "required_amount": 2,
+      "item": "farm_and_charm:roasted_corn"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Stuffed Chicken",
+      "required_amount": 2,
+      "item": "farm_and_charm:stuffed_chicken"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:corn",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

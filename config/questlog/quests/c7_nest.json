@@ -1,0 +1,47 @@
+{
+  "title": "Quem Veio Primeiro?",
+  "description": "O Chicken Nest guarda 2 ovos. Com Chicken Feed, as galinhas botam mais. Pronto, resolvemos o dilema.\n\nComo fazer:\n1. Faça o Chicken Nest (3 trigos formam 2) e coloque no chão.\n2. A conquista What Came First...? conta ao colocar o Nest.\n3. Chicken Feed na Cutting Board: coloque Wheat, Carrot e Wheat Seeds e clique de mão vazia. Saem 3.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Chicken Nest: 3 Wheat = 2\n- Chicken Feed: 1 Wheat + 1 Carrot + 1 Wheat Seeds = 3\n\n[Receita: Chicken Nest](image:fcquests:textures/gui/recipes/chicken_nest.png:176:77)\n[Receita: Chicken Feed](image:fcquests:textures/gui/recipes/board_chicken_feed.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:chicken_nest"
+  },
+  "chapter": "questlog:animais",
+  "sort_order": 1,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_ranch"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_board"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Colocar o Chicken Nest (What Came First...?)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/place_chicken_nest"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "6 Chicken Feed",
+      "required_amount": 6,
+      "item": "farm_and_charm:chicken_feed"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:egg",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

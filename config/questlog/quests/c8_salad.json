@@ -1,0 +1,32 @@
+{
+  "title": "Salada do Fazendeiro",
+  "description": "Uma salada fresca, direto da horta. Leve e verde, para compensar o Goulash.\n\nComo fazer:\n1. Lembrete: no Crafting Bowl, clique com os ingredientes (até 4) e depois segure o botão direito de mão vazia por uns 8 s.\n2. Ponha Tomato, Onion, Lettuce e Strawberry no bowl e mexa de mão vazia.\n3. Saem 2 Farmer Salad.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Farmer Salad: 1 Tomato + 1 Onion + 1 Lettuce + 1 Strawberry = 2\n\n[Receita: Farmer Salad](image:fcquests:textures/gui/recipes/bowl_farmer_salad.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:farmer_salad"
+  },
+  "chapter": "questlog:banquete",
+  "sort_order": 0,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_bread"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Farmer Salad",
+      "required_amount": 2,
+      "item": "farm_and_charm:farmer_salad"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

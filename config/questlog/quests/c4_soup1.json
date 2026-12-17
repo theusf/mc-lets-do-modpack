@@ -1,0 +1,43 @@
+{
+  "title": "Sopa do Dia",
+  "description": "Duas sopas fáceis para a panela estrear: uma de tomate com açúcar, outra de batata com cebola.\n\nComo fazer:\n1. Lembrete: o Cooking Pot fica em cima de um Stove aceso, leva até 6 ingredientes e o recipiente, e demora 45 s.\n2. Faça uma sopa por vez: ponha os ingredientes dela e 1 tigela. Cada rodada rende 1, então faça cada receita 2 vezes.\n3. Espere 45 s e pegue as sopas.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Simple Tomato Soup: 2 Tomato + 1 Sugar + 1 tigela\n- Potato Soup: 1 Potato + 1 Onion + 1 tigela\n\n[Receita: Simple Tomato Soup](image:fcquests:textures/gui/recipes/pot_simple_tomato_soup.png:176:77)\n[Receita: Potato Soup](image:fcquests:textures/gui/recipes/pot_potato_soup.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:simple_tomato_soup"
+  },
+  "chapter": "questlog:cozinha",
+  "sort_order": 7,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_pot"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Simple Tomato Soup",
+      "required_amount": 2,
+      "item": "farm_and_charm:simple_tomato_soup"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Potato Soup",
+      "required_amount": 2,
+      "item": "farm_and_charm:potato_soup"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:tomato",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

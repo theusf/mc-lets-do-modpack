@@ -1,0 +1,9 @@
+{
+  "name": "6. Fazenda Viva",
+  "icon": {
+    "item": "farm_and_charm:water_sprinkler"
+  },
+  "order": 6,
+  "default_chapter": false,
+  "hidden": false
+}

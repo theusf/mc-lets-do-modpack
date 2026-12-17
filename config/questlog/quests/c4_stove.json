@@ -1,0 +1,37 @@
+{
+  "title": "O Coração da Cozinha",
+  "description": "O Stove assa, e o calor dele também aquece o Cooking Pot e o Roaster em cima. Sem ele, nada de panela.\n\nComo fazer:\n1. Faça o Stove na bancada (veja a receita) e coloque no chão.\n2. Clique nele com o botão direito para abrir. Ponha combustível (carvão serve) e até 3 ingredientes: ele começa a assar sozinho. Cada prato leva uns 12 s e dá experiência ao ser pego.\n3. Enquanto está aceso, ele esquenta o Cooking Pot ou o Roaster colocado em cima. Se a panela não esquentar, ponha algo para assar no Stove junto com o carvão.\n4. A grelha no topo tem 4 espaços: clique com a carne para colocar, clique para virar e agache + clique para tirar.\n5. Para apagar, clique com uma garrafa de água.\n\nIngredientes:\n- Stove: 3 lingotes de ferro + 5 tijolos + 1 Campfire\n\n[Receita: Stove](image:fcquests:textures/gui/recipes/stove.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:stove"
+  },
+  "chapter": "questlog:cozinha",
+  "sort_order": 3,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_cuts"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Colocar o Stove (conquista Dinner Is Coming)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/place_stove"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:coal_block",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

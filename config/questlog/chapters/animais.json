@@ -1,0 +1,9 @@
+{
+  "name": "7. Animais Felizes",
+  "icon": {
+    "item": "farm_and_charm:chicken_coop"
+  },
+  "order": 7,
+  "default_chapter": false,
+  "hidden": false
+}

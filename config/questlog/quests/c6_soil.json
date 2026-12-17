@@ -1,0 +1,49 @@
+{
+  "title": "Terra Turbinada",
+  "description": "A Fertilized Soil acelera as plantas em volta. O Pitchfork (forcado) espalha o adubo.\n\nComo fazer:\n1. Fertilized Soil: 9 Fertilizer na bancada, ou podzol seco no Silo.\n2. Coloque a Fertilized Soil no chão (conquista Groundwork Laid).\n3. Pitchfork: 1 pepita de ferro e 2 gravetos. Clique com ele na Fertilized Soil: o adubo é gasto e as plantas num raio de 5 blocos podem crescer um estágio. Cada bloco tem 4 usos.\n4. A conquista Pitchfork Perfection conta ao usar o forcado na Fertilized Soil.\n\nIngredientes:\n- Fertilized Soil: 9 Fertilizer (3x3) ou 1 Podzol seco no Silo\n- Pitchfork: 1 pepita de ferro + 2 gravetos\n\n[Receita: Fertilized Soil](image:fcquests:textures/gui/recipes/fertilized_soil.png:176:77)\n[Receita: Fertilized Soil (Silo)](image:fcquests:textures/gui/recipes/silo_fertilized_soil_from_podzol.png:176:77)\n[Receita: Pitchfork](image:fcquests:textures/gui/recipes/pitchfork.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:fertilized_soil"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 2,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_silo"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Colocar Fertilized Soil (Groundwork Laid)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/place_fertilized_soil"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "Pitchfork",
+      "required_amount": 1,
+      "item": "farm_and_charm:pitchfork"
+    },
+    {
+      "type": "questlog:advancement",
+      "name": "Usar o Pitchfork na Fertilized Soil",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/use_pitchfork_on_fertilized_soil"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:fertilizer",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

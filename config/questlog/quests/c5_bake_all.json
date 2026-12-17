@@ -1,0 +1,45 @@
+{
+  "title": "Padeiro Lendário",
+  "description": "A conquista Baking Bonanza pede todos os pratos do Stove, feitos pelo menos uma vez. A maioria já veio nas missões anteriores.\n\nComo fazer:\n1. Faça cada prato abaixo no Stove.\n2. A conquista conta o que você já fez. Se faltar algum, repita a receita.\n3. Os 9 pratos: Baked Lamb Ham, Farmer's Bread, Grandma's Strawberry Cake, Pasta with Onion Sauce, Potato with Roast Meat, Roasted Chicken, Stuffed Rabbit, Stuffed Chicken e Roasted Corn.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:baked_lamb_ham"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 12,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_oven2"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_cake"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_oven1"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Fazer todos os pratos do Stove (Baking Bonanza)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/bake_everything"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:diamond",
+      "count": 3
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 800,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

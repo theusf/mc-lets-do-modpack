@@ -1,0 +1,43 @@
+{
+  "title": "Guardião da Plantação",
+  "description": "O Scarecrow acelera as plantas a cada 25 s num raio de 8 blocos. O Dungarees evita pisoteio e mostra a alimentação dos animais.\n\nComo fazer:\n1. Coloque um Scarecrow no chão.\n2. Os Scarecrows da conquista Farm to Table já vêm com Dungarees. Clique nele com o botão direito, de mão vazia, para tirar o macacão e ficar com ele.\n3. O Dungarees também pode ser vestido no slot de pernas.\n4. Colocar o bloco só conta depois que esta missão é desbloqueada. Se já tinha colocado antes, quebre e coloque de novo.\n5. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Os 2 Scarecrows da conquista Farm to Table já vêm com Dungarees.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:scarecrow"
+  },
+  "chapter": "questlog:banquete",
+  "sort_order": 4,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c8_all"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "name": "Colocar o Scarecrow",
+      "required_amount": 1,
+      "block": "farm_and_charm:scarecrow"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "Dungarees",
+      "required_amount": 1,
+      "item": "farm_and_charm:dungarees"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:hay_block",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

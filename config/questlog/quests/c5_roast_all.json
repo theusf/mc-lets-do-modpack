@@ -1,0 +1,41 @@
+{
+  "title": "Fúria da Assadeira",
+  "description": "A conquista Roasting Rampage pede todos os pratos do Roaster, feitos pelo menos uma vez. As missões anteriores já cobrem quase todos.\n\nComo fazer:\n1. Faça cada prato abaixo no Roaster.\n2. A conquista conta o que você já fez. Se faltar algum, repita a receita.\n3. Os 9 pratos: Bacon with Eggs, Barley Patty with Potatoes, Beef Patty with Vegetables, Chicken Wrapped in Bacon, Roasted Cod, Roasted Salmon, Lamb with Corn, Oat Pancake e Sausage with Oat Patty.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:bacon_with_eggs"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 8,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_fish"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_meats"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Fazer todos os pratos do Roaster (Roasting Rampage)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/roast_everything"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:diamond",
+      "count": 3
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 800,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

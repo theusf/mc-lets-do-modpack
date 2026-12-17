@@ -1,0 +1,9 @@
+{
+  "name": "4. Primeira Cozinha",
+  "icon": {
+    "item": "farm_and_charm:stove"
+  },
+  "order": 4,
+  "default_chapter": false,
+  "hidden": false
+}

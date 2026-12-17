@@ -1,0 +1,43 @@
+{
+  "title": "Peixe na Brasa",
+  "description": "Peixe de assadeira, com legumes e manteiga. Atenção: valem os pratos do Farm & Charm, não o peixe assado vanilla.\n\nComo fazer:\n1. Lembrete: o Roaster fica em cima de um Stove aceso, leva até 6 ingredientes e uma tigela, e demora 45 s.\n2. Pesque (ou mate) um Cod e um Salmon crus.\n3. Ponha os ingredientes e 1 tigela. Espere 45 s e pegue o prato.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Roasted Cod: 1 Carrot + 1 Lettuce + 1 Cod cru + 1 Butter + tigela\n- Roasted Salmon: 1 Corn + 1 Lettuce + 1 Salmon cru + 1 Butter + tigela\n\n[Receita: Roasted Cod](image:fcquests:textures/gui/recipes/roaster_cooked_cod.png:176:77)\n[Receita: Roasted Salmon](image:fcquests:textures/gui/recipes/roaster_cooked_salmon.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:cooked_cod"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 6,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_roaster"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Roasted Cod",
+      "required_amount": 1,
+      "item": "farm_and_charm:cooked_cod"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Roasted Salmon",
+      "required_amount": 1,
+      "item": "farm_and_charm:cooked_salmon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:fishing_rod",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

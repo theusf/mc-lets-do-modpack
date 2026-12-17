@@ -1,0 +1,49 @@
+{
+  "title": "Frota da Fazenda",
+  "description": "Plow, Seeder e Supply Cart: você ou um cavalo domado puxa. Dá para arar, semear e carregar a colheita em uma volta só.\n\nComo fazer:\n1. Faça os três na bancada (veja as receitas).\n2. Para usar, coloque no chão e clique com o botão direito: você passa a puxar. Para engatar num cavalo ou burro domado, clique no animal.\n3. Plow: agache + botão direito abaixa o arado. Ande e ele ara a terra.\n4. Seeder: leva sementes dentro e planta na terra arada enquanto anda. Supply Cart: agache + botão direito abre o baú.\n5. Para um cavalo puxar, ele precisa ser domado (veja o capítulo 7).\n6. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Plow: 3 pepitas de ferro + 2 tábuas\n- Seeder: 3 Wheat Seeds + 3 pepitas de ferro + 2 tábuas\n- Supply Cart: 2 lingotes de ferro + 1 baú + 3 lajes + 2 tábuas\n\n[Receita: Plow](image:fcquests:textures/gui/recipes/plow.png:176:77)\n[Receita: Seeder](image:fcquests:textures/gui/recipes/seeder.png:176:77)\n[Receita: Supply Cart](image:fcquests:textures/gui/recipes/supply_cart.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:plow"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 7,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_farmland"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Plow",
+      "required_amount": 1,
+      "item": "farm_and_charm:plow"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "Seeder",
+      "required_amount": 1,
+      "item": "farm_and_charm:seeder"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "Supply Cart",
+      "required_amount": 1,
+      "item": "farm_and_charm:supply_cart"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:saddle",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 400,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}
