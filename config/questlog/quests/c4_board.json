@@ -1,0 +1,57 @@
+{
+  "title": "Tábua e Cutelo",
+  "description": "A Cutting Board é o balcão do açougueiro: ela transforma carne crua e lã em ingredientes de verdade.\n\nComo fazer:\n1. Faça a Cutting Board (1 graveto e 2 tábuas) e o Iron Cleaver (3 lingotes de ferro e 1 graveto) na bancada.\n2. Coloque a Cutting Board em cima de um bloco.\n3. Com o Cleaver na mão, clique com o botão direito na tábua: ele fica cravado nela.\n4. Agora pegue o ingrediente na mão (ex.: carne crua) e segure o botão direito na tábua até cortar. O Iron Cleaver pede 5 cortes por item (o de diamante 3, o de netherite 1).\n5. Para recuperar o Cleaver, clique na tábua de mão vazia.\n6. Dica: 1 lã dá 4 barbantes e 1 cana-de-açúcar dá 2 açúcares. Machado na tábua descasca tronco (segure o botão direito com um tronco). A tábua também monta receitas: sem Cleaver nela, coloque os ingredientes um a um e clique de mão vazia. Errou? Agache + botão direito devolve o último.\n7. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\n[Receita: Cutting Board](image:fcquests:textures/gui/recipes/cutting_board.png:176:77)\n[Receita: Iron Cleaver](image:fcquests:textures/gui/recipes/iron_cleaver.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:cutting_board"
+  },
+  "chapter": "questlog:cozinha",
+  "sort_order": 0,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_wild"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_pantry"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_mincer"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Cutting Board",
+      "required_amount": 1,
+      "item": "farm_and_charm:cutting_board"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "Iron Cleaver",
+      "required_amount": 1,
+      "item": "farm_and_charm:iron_cleaver"
+    },
+    {
+      "type": "questlog:advancement",
+      "name": "Usar a Cutting Board (conquista Chop Chop)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/use_cutting_board"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:beef",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 200,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

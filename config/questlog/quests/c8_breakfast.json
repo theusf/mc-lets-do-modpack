@@ -1,0 +1,41 @@
+{
+  "title": "Café do Campeão",
+  "description": "O Farmer's Breakfast junta pão, bacon com ovos e milho assado: o café mais completo do mod.\n\nComo fazer:\n1. Faça na bancada de crafting, sem fogo.\n2. Receita sem forma: Farmer's Bread + Bacon with Eggs + Roasted Corn.\n3. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Farmer's Breakfast: 1 Farmer's Bread + 1 Bacon with Eggs + 1 Roasted Corn\n\n[Receita: Farmer's Breakfast](image:fcquests:textures/gui/recipes/farmers_breakfast.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:farmers_breakfast"
+  },
+  "chapter": "questlog:banquete",
+  "sort_order": 1,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_breakfast"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_oven1"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Farmer's Breakfast",
+      "required_amount": 1,
+      "item": "farm_and_charm:farmers_breakfast"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:golden_apple",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 400,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

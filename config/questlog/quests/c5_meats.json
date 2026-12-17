@@ -1,0 +1,65 @@
+{
+  "title": "Prato Feito",
+  "description": "Cinco pratos de carne no Roaster. Um deles leva Raw Pasta, que sai da massa na Cutting Board ou no Mincer (como na missão Domingo de Macarrão).\n\nComo fazer:\n1. Lembrete: o Roaster fica em cima de um Stove aceso, leva até 6 ingredientes e uma tigela, e demora 45 s.\n2. Faça cada prato com 1 tigela e espere 45 s.\n3. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Lamb with Corn: 1 Carrot + 1 Corn + 1 Lamb Ham + 1 Butter + tigela\n- Beef Patty with Vegetables: 1 Beef + 1 Carrot + 1 Butter + 1 Potato + 1 Beetroot + 1 Lettuce + tigela = 2\n- Sausage with Oat Patty: 1 Oat + 1 Butter + 1 Potato + 1 Carrot + 2 Minced Beef + tigela = 2\n- Barley Patty with Potatoes: 2 Barley + 1 Potato + 1 Butter + 1 ovo + 1 Lettuce + tigela = 2\n- Chicken Wrapped in Bacon with Noodles: 1 Bacon + 1 Chicken Parts + 1 Raw Pasta + 1 Butter + tigela\n\n[Receita: Lamb with Corn](image:fcquests:textures/gui/recipes/roaster_lamb_with_corn.png:176:77)\n[Receita: Beef Patty with Vegetables](image:fcquests:textures/gui/recipes/roaster_beef_patty_with_vegetables.png:176:77)\n[Receita: Sausage with Oat Patty](image:fcquests:textures/gui/recipes/roaster_sausage_with_oat_patty.png:176:77)\n[Receita: Barley Patty with Potatoes](image:fcquests:textures/gui/recipes/roaster_barley_patties_with_potatoes.png:176:77)\n[Receita: Chicken Wrapped in Bacon](image:fcquests:textures/gui/recipes/roaster_chicken_wrapped_in_bacon.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:lamb_with_corn"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 7,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_breakfast"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_pasta"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Lamb with Corn",
+      "required_amount": 1,
+      "item": "farm_and_charm:lamb_with_corn"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Beef Patty with Vegetables",
+      "required_amount": 2,
+      "item": "farm_and_charm:beef_patty_with_vegetables"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Sausage with Oat Patty",
+      "required_amount": 2,
+      "item": "farm_and_charm:sausage_with_oat_patty"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Barley Patty with Potatoes",
+      "required_amount": 2,
+      "item": "farm_and_charm:barley_patties_with_potatoes"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Chicken Wrapped in Bacon",
+      "required_amount": 1,
+      "item": "farm_and_charm:chicken_wrapped_in_bacon"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:golden_carrot",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

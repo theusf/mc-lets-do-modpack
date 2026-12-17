@@ -1,0 +1,53 @@
+{
+  "title": "Da Fazenda à Mesa",
+  "description": "A conquista Farm to Table pede os 30 pratos e chás do Farm & Charm, feitos pelo menos uma vez, e dá 2 Scarecrows com Dungarees.\n\nComo fazer:\n1. Faça cada prato uma vez, no lugar certo.\n2. A conquista conta o que você já fez.\n3. Os 30: Farmer Salad, Goulash, Simple Tomato Soup, Barley Soup, Onion Soup, Potato Soup, Pasta with Onion Sauce, Corn Grits, Oatmeal with Strawberries, Sausage with Oat Patty, Lamb with Corn, Beef Patty with Vegetables, Barley Patty with Potatoes, Bacon with Eggs, Chicken Wrapped in Bacon, Roasted Salmon, Roasted Cod, Roasted Chicken, Oat Pancake, Roasted Corn, Potato with Roast Meat, Baked Lamb Ham, Farmer's Breakfast, Stuffed Chicken, Stuffed Rabbit, Grandma's Strawberry Cake, Farmer's Bread, Strawberry Tea, Nettle Tea e Ribwort Tea.",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:farmers_breakfast"
+  },
+  "chapter": "questlog:banquete",
+  "sort_order": 3,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c8_salad"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c8_breakfast"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_cook_all"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_roast_all"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_bake_all"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Fazer todos os pratos do mod (Farm to Table)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/make_everything"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:netherite_ingot",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 1500,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Caldeirão Cheio",
+  "description": "Mais três sopas para a panela. Pão na sopa de cebola e farinha no mingau de milho: nada se perde.\n\nComo fazer:\n1. Lembrete: o Cooking Pot fica em cima de um Stove aceso, leva até 6 ingredientes e o recipiente, e demora 45 s.\n2. Faça uma sopa por vez: ingredientes + 1 tigela, 45 s. Cada rodada rende 1, então faça cada receita 2 vezes.\n3. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Barley Soup: 2 Barley + 1 balde de água + 1 ovo + 1 tigela\n- Onion Soup: 1 Farmer's Bread + 2 Onion + 1 tigela\n- Corn Grits: 2 Corn + 1 Flour + 1 tigela\n\n[Receita: Barley Soup](image:fcquests:textures/gui/recipes/pot_barley_soup.png:176:77)\n[Receita: Onion Soup](image:fcquests:textures/gui/recipes/pot_onion_soup.png:176:77)\n[Receita: Corn Grits](image:fcquests:textures/gui/recipes/pot_corn_grits.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:onion_soup"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 1,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_bread"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Barley Soup",
+      "required_amount": 2,
+      "item": "farm_and_charm:barley_soup"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Onion Soup",
+      "required_amount": 2,
+      "item": "farm_and_charm:onion_soup"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Corn Grits",
+      "required_amount": 2,
+      "item": "farm_and_charm:corn_grits"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bowl",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Pão da Fazenda",
+  "description": "Dough e Farmer's Bread: a massa que vira pão, bolo e macarrão mais à frente. Aqui a cozinha ganha ritmo de padaria.\n\nComo fazer:\n1. Lembrete: no Crafting Bowl, clique com os ingredientes (até 4) e depois segure o botão direito de mão vazia por uns 8 s.\n2. Dough: no Crafting Bowl, ponha 1 Flour, 1 Yeast e 1 balde de água. Mexa de mão vazia e saem 5 Dough.\n3. Lembrete: o Stove leva até 3 ingredientes mais combustível e termina cada prato em uns 12 s.\n4. Farmer's Bread: no Stove, ponha 1 Dough e 1 balde de água. Saem 3 pães.\n5. Atenção: assar gasta massa. Faça as 10 Dough primeiro e mais massa depois, se precisar, porque as metas contam o que está no inventário agora.\n6. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Dough: 1 Flour + 1 Yeast + 1 balde de água = 5\n- Farmer's Bread: 1 Dough + 1 balde de água = 3\n\n[Receita: Dough](image:fcquests:textures/gui/recipes/bowl_dough.png:176:77)\n[Receita: Farmer's Bread](image:fcquests:textures/gui/recipes/oven_farmers_bread.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:farmers_bread"
+  },
+  "chapter": "questlog:cozinha",
+  "sort_order": 9,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_yeast"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_bowl"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "10 Dough",
+      "required_amount": 10,
+      "item": "farm_and_charm:dough"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "6 Farmer's Bread",
+      "required_amount": 6,
+      "item": "farm_and_charm:farmers_bread"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "minecraft:golden_carrot",
+          "count": 16
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:diamond",
+          "count": 2
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:honey_bottle",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

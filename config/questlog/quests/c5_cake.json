@@ -1,0 +1,37 @@
+{
+  "title": "Bolo da Vovó",
+  "description": "O bolo da vovó é de morango, com o carinho de quem só deixa pegar depois que esfria.\n\nComo fazer:\n1. Lembrete: o Stove leva até 3 ingredientes mais combustível e termina cada prato em uns 12 s.\n2. Ponha os ingredientes e combustível no Stove e espere uns 12 s.\n3. Saem 2 bolos por fornada.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Grandma's Strawberry Cake: 1 Dough + 1 Strawberry + 1 Sugar = 2\n\n[Receita: Grandma's Strawberry Cake](image:fcquests:textures/gui/recipes/oven_grandmothers_strawberry_cake.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:grandmothers_strawberry_cake"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 11,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_pasta"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Grandma's Strawberry Cake",
+      "required_amount": 2,
+      "item": "farm_and_charm:grandmothers_strawberry_cake"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:cake",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 350,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

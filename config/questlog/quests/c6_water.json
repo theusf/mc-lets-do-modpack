@@ -1,0 +1,47 @@
+{
+  "title": "Água na Roça",
+  "description": "O Timber Well bombeia água e o Water Sprinkler rega sozinho em um raio de 8 blocos, sem precisar de fonte.\n\nComo fazer:\n1. Faça o Timber Well (3 troncos, 4 tábuas e 1 balde) e coloque com uma fonte de água até 6 blocos abaixo.\n2. Clique com a mão vazia para bombear; ele guarda 3 baldes e enche devagar na chuva.\n3. Faça o Water Sprinkler (veja a receita) e coloque no campo.\n4. A conquista Splash and Sprinkle conta ao colocar o sprinkler.\n5. Colocar o bloco só conta depois que esta missão é desbloqueada. Se já tinha colocado antes, quebre e coloque de novo.\n\nIngredientes:\n- Timber Well: 3 troncos + 4 tábuas + 1 balde\n- Water Sprinkler: 2 lingotes de ferro + 6 tábuas + 1 balde de água\n\n[Receita: Timber Well](image:fcquests:textures/gui/recipes/timber_well.png:176:77)\n[Receita: Water Sprinkler](image:fcquests:textures/gui/recipes/water_sprinkler.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:timber_well"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 4,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_wild"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_iron1"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "name": "Colocar o Timber Well",
+      "required_amount": 1,
+      "block": "farm_and_charm:timber_well"
+    },
+    {
+      "type": "questlog:advancement",
+      "name": "Colocar o Water Sprinkler (Splash and Sprinkle)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/place_water_sprinkler"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:water_sprinkler",
+      "count": 1
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

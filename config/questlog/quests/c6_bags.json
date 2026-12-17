@@ -1,0 +1,93 @@
+{
+  "title": "Colheita Ensacada",
+  "description": "Sacos e fardos compactam a colheita: 9 itens iguais viram 1 bloco. Aqui é arrumação com muito xp.\n\nComo fazer:\n1. Junte 9 do item em uma grade 3x3 na bancada.\n2. Cada receita se desfaz depois no mesmo formato (1 bloco vira 9 itens).\n3. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- 9 Corn = 1 Bag of Corn\n- 9 Tomato = 1 Bag of Tomatoes\n- 9 Onion = 1 Bag of Onions\n- 9 Lettuce = 1 Bag of Lettuce\n- 9 Strawberry = 1 Bag of Strawberries\n- 9 Barley = 1 Barley Bale\n- 9 Oat = 1 Oat Bale\n\n[Receita: Bag of Corn](image:fcquests:textures/gui/recipes/corn_bag.png:176:77)\n[Receita: Bag of Tomatoes](image:fcquests:textures/gui/recipes/tomato_bag.png:176:77)\n[Receita: Bag of Onions](image:fcquests:textures/gui/recipes/onion_bag.png:176:77)\n[Receita: Bag of Lettuce](image:fcquests:textures/gui/recipes/lettuce_bag.png:176:77)\n[Receita: Bag of Strawberries](image:fcquests:textures/gui/recipes/strawberry_bag.png:176:77)\n[Receita: Barley Bale](image:fcquests:textures/gui/recipes/barley_ball.png:176:77)\n[Receita: Oat Bale](image:fcquests:textures/gui/recipes/oat_ball.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:corn_bag"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 8,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_giant"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_rope"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Bag of Corn",
+      "required_amount": 2,
+      "item": "farm_and_charm:corn_bag"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Bag of Tomatoes",
+      "required_amount": 2,
+      "item": "farm_and_charm:tomato_bag"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Bag of Onions",
+      "required_amount": 2,
+      "item": "farm_and_charm:onion_bag"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Bag of Lettuce",
+      "required_amount": 2,
+      "item": "farm_and_charm:lettuce_bag"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Bag of Strawberries",
+      "required_amount": 2,
+      "item": "farm_and_charm:strawberry_bag"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Barley Bale",
+      "required_amount": 2,
+      "item": "farm_and_charm:barley_ball"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Oat Bale",
+      "required_amount": 2,
+      "item": "farm_and_charm:oat_ball"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "minecraft:diamond",
+          "count": 5
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:emerald",
+          "count": 32
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:iron_block",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 700,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Assadeira Nova",
+  "description": "O Roaster é a assadeira: pratos de carne e café da manhã saem dele. Funciona como o Cooking Pot, em cima do fogo.\n\nComo fazer:\n1. Faça o Roaster na bancada (veja a receita).\n2. Coloque em cima de um Stove aceso (magma ou caldeirão de lava também servem).\n3. Ponha até 6 ingredientes e 1 tigela. Espere 45 s e pegue o prato.\n4. A conquista Roast and Boast conta ao fazer e colocar o Roaster.\n\nIngredientes:\n- Roaster: 5 lingotes de ferro + 3 pepitas de ferro\n\n[Receita: Roaster](image:fcquests:textures/gui/recipes/roaster.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:roaster"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 4,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_bread"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Colocar o Roaster (conquista Roast and Boast)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/place_roaster"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:butter",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

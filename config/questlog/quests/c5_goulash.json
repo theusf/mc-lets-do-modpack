@@ -1,0 +1,37 @@
+{
+  "title": "Goulash de Respeito",
+  "description": "O prato-chefe da panela. Ele leva uma Simple Tomato Soup já pronta como base.\n\nComo fazer:\n1. Lembrete: o Cooking Pot fica em cima de um Stove aceso, leva até 6 ingredientes e o recipiente, e demora 45 s.\n2. Faça a Simple Tomato Soup primeiro (2 Tomato + 1 Sugar + tigela).\n3. Depois ponha os ingredientes no pot. Este prato não pede tigela vazia: a da sopa já serve.\n4. Espere 45 s e pegue o Goulash.\n5. Dica: a Simple Tomato Soup é gasta no preparo, então faça 2 sopas para os 2 Goulash.\n\nIngredientes:\n- Goulash: 1 Onion + 1 Cooked Beef + 1 Simple Tomato Soup + 1 Carrot + 1 Potato\n- Cooked Beef é o bife vanilla (assado na fornalha ou na fogueira).\n\n[Receita: Goulash](image:fcquests:textures/gui/recipes/pot_goulash.png:176:77)\n[Receita: Simple Tomato Soup](image:fcquests:textures/gui/recipes/pot_simple_tomato_soup.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:goulash"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 2,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_soups"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Goulash",
+      "required_amount": 2,
+      "item": "farm_and_charm:goulash"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:cooked_beef",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 400,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

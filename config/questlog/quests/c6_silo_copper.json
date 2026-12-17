@@ -1,0 +1,41 @@
+{
+  "title": "Silo de Cobre",
+  "description": "O Silo de Cobre é a versão chique do Wooden Silo. Fica reluzente e o cobre agradece.\n\nComo fazer:\n1. Faça na bancada com 1 Wooden Silo no centro e cobre em volta.\n2. Use como o silo de madeira: clique com o item para encher e abra a escotilha para soltar.\n3. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Copper Silo: 8 lingotes de cobre + 1 Wooden Silo no centro\n\n[Receita: Copper Silo](image:fcquests:textures/gui/recipes/silo_copper.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:silo_copper"
+  },
+  "chapter": "questlog:fazenda",
+  "sort_order": 1,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c6_silo"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_copper"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "4 Copper Silo",
+      "required_amount": 4,
+      "item": "farm_and_charm:silo_copper"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bone_block",
+      "count": 8
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

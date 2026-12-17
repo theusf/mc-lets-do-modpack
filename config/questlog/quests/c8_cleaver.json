@@ -1,0 +1,47 @@
+{
+  "title": "Açougueiro Lendário",
+  "description": "O Diamond Cleaver corta mais rápido (3 cortes) e pode derrubar a cabeça de mobs. Sem exageros.\n\nComo fazer:\n1. Faça o Diamond Cleaver na bancada.\n2. A conquista Heads Will Roll conta ao derrotar um mob com um Cleaver na mão.\n3. O Cleaver também funciona na Cutting Board.\n\nIngredientes:\n- Diamond Cleaver: 3 diamantes + 1 graveto\n\n[Receita: Diamond Cleaver](image:fcquests:textures/gui/recipes/diamond_cleaver.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:diamond_cleaver"
+  },
+  "chapter": "questlog:banquete",
+  "sort_order": 2,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_board"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c2_diamonds"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "Diamond Cleaver",
+      "required_amount": 1,
+      "item": "farm_and_charm:diamond_cleaver"
+    },
+    {
+      "type": "questlog:advancement",
+      "name": "Derrotar um mob com um Cleaver (Heads Will Roll)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/cleaver_kill"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:diamond",
+      "count": 2
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 500,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

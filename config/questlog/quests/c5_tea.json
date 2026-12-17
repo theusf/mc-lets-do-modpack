@@ -1,0 +1,53 @@
+{
+  "title": "Hora do Chá",
+  "description": "Chás dão efeitos: Strawberry Tea dá Haste, Nettle Tea cura na hora e Ribwort Tea dá regeneração. Mindinho para fora, por favor.\n\nComo fazer:\n1. Lembrete: o Cooking Pot fica em cima de um Stove aceso, leva até 6 ingredientes e o recipiente, e demora 45 s.\n2. Aqui o recipiente é o frasco de vidro (Glass Bottle), não a tigela.\n3. Em cada chá: 1 balde de água + 2 plantas iguais + 1 frasco de vidro.\n4. Espere 45 s e pegue o chá.\n5. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Nettle Tea: 1 balde de água + 2 Wild Nettle + 1 Glass Bottle\n- Ribwort Tea: 1 balde de água + 2 Wild Ribwort + 1 Glass Bottle\n- Strawberry Tea: 1 balde de água + 2 Strawberry + 1 Glass Bottle\n\n[Receita: Nettle Tea](image:fcquests:textures/gui/recipes/pot_nettle_tea.png:176:77)\n[Receita: Ribwort Tea](image:fcquests:textures/gui/recipes/pot_ribwort_tea.png:176:77)\n[Receita: Strawberry Tea](image:fcquests:textures/gui/recipes/pot_strawberry_tea.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:nettle_tea"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 0,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_bread"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_herbs"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Nettle Tea",
+      "required_amount": 1,
+      "item": "farm_and_charm:nettle_tea"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Ribwort Tea",
+      "required_amount": 1,
+      "item": "farm_and_charm:ribwort_tea"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Strawberry Tea",
+      "required_amount": 1,
+      "item": "farm_and_charm:strawberry_tea"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:glass_bottle",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 300,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

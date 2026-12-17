@@ -1,0 +1,71 @@
+{
+  "title": "Lenda da Fazenda",
+  "description": "Último desafio: copie o Scarecrow e monte a mesa do banquete com pães, bolos e goulash. Dá fome só de ler.\n\nComo fazer:\n1. Scarecrow: na bancada, 1 Scarecrow + 1 Barley Bale + 3 gravetos formam 2.\n2. Farmer's Bread (Stove): 1 Dough + 1 balde de água = 3. Grandma's Strawberry Cake: 1 Dough + 1 Strawberry + 1 Sugar = 2.\n3. Goulash (Cooking Pot): veja a missão Goulash de Respeito.\n4. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Scarecrow: 1 Scarecrow + 1 Barley Bale + 3 gravetos = 2\n\n[Receita: Scarecrow](image:fcquests:textures/gui/recipes/scarecrow.png:176:77)\n[Receita: Farmer's Bread](image:fcquests:textures/gui/recipes/oven_farmers_bread.png:176:77)\n[Receita: Grandma's Strawberry Cake](image:fcquests:textures/gui/recipes/oven_grandmothers_strawberry_cake.png:176:77)\n[Receita: Goulash](image:fcquests:textures/gui/recipes/pot_goulash.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:farmers_breakfast"
+  },
+  "chapter": "questlog:banquete",
+  "sort_order": 5,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c8_scarecrow"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Scarecrow",
+      "required_amount": 2,
+      "item": "farm_and_charm:scarecrow"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "8 Farmer's Bread",
+      "required_amount": 8,
+      "item": "farm_and_charm:farmers_bread"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Grandma's Strawberry Cake",
+      "required_amount": 2,
+      "item": "farm_and_charm:grandmothers_strawberry_cake"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Goulash",
+      "required_amount": 2,
+      "item": "farm_and_charm:goulash"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:choice",
+      "pick_count": 1,
+      "choices": [
+        {
+          "type": "questlog:item",
+          "item": "minecraft:totem_of_undying",
+          "count": 1
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:beacon",
+          "count": 1
+        },
+        {
+          "type": "questlog:item",
+          "item": "minecraft:enchanted_golden_apple",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 2000,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

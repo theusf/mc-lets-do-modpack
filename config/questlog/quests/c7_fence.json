@@ -1,0 +1,43 @@
+{
+  "title": "Porteira Aberta",
+  "description": "A Cattle Grid deixa você passar mas segura o gado. Com a Chicken Fence, nada de fuga.\n\nComo fazer:\n1. Faça os dois na bancada (veja as receitas) e coloque.\n2. Cattle Grid: coloque no chão na entrada do cercado: você passa, o gado não.\n3. Chicken Fence: alinhe em volta do galinheiro.\n4. Stable Floor: 4 Packed Dirt na bancada (2x2). Packed Dirt: 4 terras (2x2).\n5. Colocar o bloco só conta depois que esta missão é desbloqueada. Se já tinha colocado antes, quebre e coloque de novo.\n\nIngredientes:\n- Cattle Grid: 5 pepitas de ferro + 2 gravetos + 1 cobblestone = 2\n- Chicken Fence: 2 pepitas de ferro + 4 gravetos = 16\n\n[Receita: Cattle Grid](image:fcquests:textures/gui/recipes/cattlegrid.png:176:77)\n[Receita: Chicken Fence](image:fcquests:textures/gui/recipes/chicken_fence.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:cattlegrid"
+  },
+  "chapter": "questlog:animais",
+  "sort_order": 3,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c7_troughs"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:block_place",
+      "name": "Colocar 2 Cattle Grid",
+      "required_amount": 2,
+      "block": "farm_and_charm:cattlegrid"
+    },
+    {
+      "type": "questlog:block_place",
+      "name": "Colocar 16 Chicken Fence",
+      "required_amount": 16,
+      "block": "farm_and_charm:chicken_fence"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "farm_and_charm:stable_floor",
+      "count": 32
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

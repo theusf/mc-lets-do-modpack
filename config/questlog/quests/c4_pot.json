@@ -1,0 +1,37 @@
+{
+  "title": "Panela no Fogo",
+  "description": "O Cooking Pot faz sopas, chás e fermento. Sem fogo embaixo ela não esquenta.\n\nComo fazer:\n1. Faça o Cooking Pot na bancada (veja a receita).\n2. Coloque em cima de um Stove aceso. Magma ou um caldeirão de lava embaixo também servem.\n3. Ponha até 6 ingredientes e o recipiente (tigela; frasco de vidro para chá).\n4. Espere 45 s e pegue o prato.\n5. A conquista Potluck Preparations conta ao fazer e colocar o Cooking Pot.\n\nIngredientes:\n- Cooking Pot: 5 lingotes de ferro + 1 pá de madeira\n\n[Receita: Cooking Pot](image:fcquests:textures/gui/recipes/cooking_pot.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:cooking_pot"
+  },
+  "chapter": "questlog:cozinha",
+  "sort_order": 6,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_stove"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Colocar o Cooking Pot (conquista Potluck Preparations)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/place_cooking_pot"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:bowl",
+      "count": 16
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

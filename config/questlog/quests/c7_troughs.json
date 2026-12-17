@@ -1,0 +1,47 @@
+{
+  "title": "Cocho e Bebedouro",
+  "description": "Animais bem alimentados ficam prontos para reproduzir. Feeding Trough para comida, Water Trough para água.\n\nComo fazer:\n1. Feeding Trough: faça na bancada (veja a receita) e coloque no chão.\n2. Clique nele com sementes na mão. Cabem 4, de um tipo só (qualquer semente serve para qualquer animal).\n3. Water Trough: faça, coloque e clique com um balde de água. Ele reduz a espera para reproduzir.\n4. A conquista Dinner Bell Rings conta ao colocar o Feeding Trough.\n5. Colocar o bloco só conta depois que esta missão é desbloqueada. Se já tinha colocado antes, quebre e coloque de novo.\n\nIngredientes:\n- Feeding Trough: 4 lingotes de ferro + 3 tábuas + 2 lajes = 2\n- Water Trough: 2 tábuas + 3 lajes = 2\n\n[Receita: Feeding Trough](image:fcquests:textures/gui/recipes/feeding_trough.png:176:77)\n[Receita: Water Trough](image:fcquests:textures/gui/recipes/water_trough.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:feeding_trough"
+  },
+  "chapter": "questlog:animais",
+  "sort_order": 0,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c3_ranch"
+    },
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c4_board"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:advancement",
+      "name": "Colocar o Feeding Trough (Dinner Bell Rings)",
+      "required_amount": 1,
+      "advancement": "farm_and_charm:main/place_feeding_trough"
+    },
+    {
+      "type": "questlog:block_place",
+      "name": "Colocar 2 Water Trough",
+      "required_amount": 2,
+      "block": "farm_and_charm:water_trough"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:wheat_seeds",
+      "count": 64
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 250,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}

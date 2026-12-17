@@ -1,0 +1,49 @@
+{
+  "title": "Forno de Festa",
+  "description": "Prato de festa no Stove. O mel vem da colmeia e o coelho, da natureza.\n\nComo fazer:\n1. Lembrete: o Stove leva até 3 ingredientes mais combustível e termina cada prato em uns 12 s.\n2. Honey Bottle: segure um Glass Bottle e clique numa colmeia cheia, com uma fogueira embaixo para as abelhas não se irritarem.\n3. Coelho: procure em desertos, taigas e planícies nevadas.\n4. Ponha os ingredientes e combustível no Stove e espere uns 12 s.\n5. Para completar, tenha todos os itens pedidos no inventário ao mesmo tempo. Não coma antes!\n\nIngredientes:\n- Baked Lamb Ham: 1 Lettuce + 1 Lamb Ham\n- Potato with Roast Meat: 1 Potato + 1 Beef cru + 1 Honey Bottle = 2\n- Stuffed Rabbit: 1 Onion + 1 Rabbit cru + 1 Carrot\n\n[Receita: Baked Lamb Ham](image:fcquests:textures/gui/recipes/oven_baked_lamb_ham.png:176:77)\n[Receita: Potato with Roast Meat](image:fcquests:textures/gui/recipes/oven_potato_with_roast_meat.png:176:77)\n[Receita: Stuffed Rabbit](image:fcquests:textures/gui/recipes/oven_stuffed_rabbit.png:176:77)",
+  "description_completed": "Concluído! Pegue a recompensa e siga para a próxima.",
+  "icon": {
+    "item": "farm_and_charm:stuffed_rabbit"
+  },
+  "chapter": "questlog:pratos",
+  "sort_order": 10,
+  "requirements": [
+    {
+      "type": "questlog:quest_complete",
+      "quest": "questlog:c5_pasta"
+    }
+  ],
+  "objectives": [
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Baked Lamb Ham",
+      "required_amount": 1,
+      "item": "farm_and_charm:baked_lamb_ham"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "2 Potato with Roast Meat",
+      "required_amount": 2,
+      "item": "farm_and_charm:potato_with_roast_meat"
+    },
+    {
+      "type": "questlog:item_obtain",
+      "name": "1 Stuffed Rabbit",
+      "required_amount": 1,
+      "item": "farm_and_charm:stuffed_rabbit"
+    }
+  ],
+  "rewards": [
+    {
+      "type": "questlog:item",
+      "item": "minecraft:honey_bottle",
+      "count": 4
+    },
+    {
+      "type": "questlog:experience",
+      "experience": 400,
+      "levels": false,
+      "auto_claim": true
+    }
+  ]
+}
