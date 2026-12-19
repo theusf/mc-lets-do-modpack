@@ -64,6 +64,24 @@ end1 = chain("main", None, [
  [choice(it(M("iron_ingot"), 16), it(M("hopper"), 4), it(M("name_tag"), 2)), xp(200)]),
 ])
 
+# Construtora: missão paralela, depende só das boas-vindas (mod Builders OG)
+B = lambda i: "buildersog:" + i
+quest("main", "c1_builders", "Construtora da Vila", B("construction_desk"),
+ "Não quer construir a casa na mão? Contrate uma equipe de pedreiros.\n\n"
+ "Como fazer:\n"
+ "1. Coloque a Construction Desk no chão. A casa vai ser construída atrás dela.\n"
+ "2. Clique na mesa e escolha a planta com as setas. Um holograma mostra onde a casa vai ficar. Dá para girar e mover.\n"
+ "3. A aba de materiais mostra o que falta. Coloque os materiais nos espaços da mesa (funil também serve).\n"
+ "4. Clique em Hire para pagar em esmeraldas: 1 a cada 100 blocos, mais 2 por pedreiro. Elas saem do inventário primeiro e depois da mesa.\n"
+ "5. Os pedreiros aparecem, limpam o terreno e constroem bloco por bloco. Se faltar material, eles esperam você colocar mais.\n\n"
+ "Dicas:\n"
+ "- Outra mesa: 3 papéis em cima, tábua + bancada de trabalho + tábua no meio, 2 tábuas embaixo.\n"
+ "- A Measuring Tape copia uma construção sua: clique em dois cantos opostos e agache + clique para salvar como planta.\n"
+ "- Esmeraldas: venda a colheita para os villagers fazendeiros.",
+ [ob("read", "Ler esta quest")],
+ [it(B("construction_desk")), it(B("measuring_tape")), it(M("emerald"), 16), xp(150)],
+ after="c1_welcome", order=10)
+
 # ---------- Capítulo 2: Mineração Pesada ----------
 end2 = chain("mineracao", end1, [
 ("c2_iron1", "Um Pack de Ferro", M("iron_ingot"),

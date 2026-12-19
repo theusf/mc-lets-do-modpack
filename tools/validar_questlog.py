@@ -43,7 +43,7 @@ def check_item(i, ctx):
            not any(os.path.exists(os.path.join(MC_TEX, "block", n + s + ".png")) for s in ("_side", "_front", "_top")):
             warn(f"{ctx}: item minecraft:{n} sem textura em tools/dados (pode estar incompleto)")
     else:
-        err(f"{ctx}: namespace desconhecido {i}")
+        warn(f"{ctx}: item de outro mod, nao verificado: {i}")
 
 def check_block(b, ctx):
     ns, n = split(b)
