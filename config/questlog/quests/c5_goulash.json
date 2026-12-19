@@ -32,6 +32,11 @@
       "experience": 400,
       "levels": false,
       "auto_claim": true
+    },
+    {
+      "type": "questlog:item",
+      "item": "minecraft:emerald",
+      "count": 8
     }
   ]
 }

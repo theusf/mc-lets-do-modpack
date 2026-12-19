@@ -20,6 +20,10 @@ def choice(*opts): return {"type": "questlog:choice", "pick_count": 1, "choices"
 DONE = "Concluído! Pegue a recompensa e siga para a próxima."
 def quest(chapter, qid, title, icon, desc, objs, rewards, after=None, order=0):
     reqs = after if isinstance(after, list) else ([after] if after else [])
+    # Esmeraldas: 1 a cada 50 de XP (pagam os pedreiros do Builders OG). Missões que já dão esmeraldas ficam como estão.
+    xp_total = sum(r.get("experience", 0) for r in rewards if r.get("type") == "questlog:experience")
+    if xp_total and not any(r.get("item") == M("emerald") for r in rewards):
+        rewards = rewards + [it(M("emerald"), max(2, round(xp_total / 50)))]
     w(f"{Q}/{qid}.json", {
         "title": title, "description": desc, "description_completed": DONE,
         "icon": {"item": icon}, "chapter": "questlog:" + chapter, "sort_order": order,
