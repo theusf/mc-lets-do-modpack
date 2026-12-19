@@ -69,14 +69,14 @@ B = lambda i: "buildersog:" + i
 quest("main", "c1_builders", "Construtora da Vila", B("construction_desk"),
  "Não quer construir a casa na mão? Contrate uma equipe de pedreiros.\n\n"
  "Como fazer:\n"
- "1. Coloque a Construction Desk no chão. A casa vai ser construída atrás dela.\n"
+ "1. Coloque a Mesa de Obras no chão. A casa vai ser construída atrás dela.\n"
  "2. Clique na mesa e escolha a planta com as setas. Um holograma mostra onde a casa vai ficar. Dá para girar e mover.\n"
- "3. A aba de materiais mostra o que falta. Coloque os materiais nos espaços da mesa (funil também serve).\n"
- "4. Clique em Hire para pagar em esmeraldas: 1 a cada 100 blocos, mais 2 por pedreiro. Elas saem do inventário primeiro e depois da mesa.\n"
+ "3. A aba Materiais mostra o que falta. Coloque os materiais nos espaços da mesa (funil também serve).\n"
+ "4. clique em Contratar para pagar em esmeraldas: 1 a cada 100 blocos, mais 2 por pedreiro. Elas saem do inventário primeiro e depois da mesa.\n"
  "5. Os pedreiros aparecem, limpam o terreno e constroem bloco por bloco. Se faltar material, eles esperam você colocar mais.\n\n"
  "Dicas:\n"
  "- Outra mesa: 3 papéis em cima, tábua + bancada de trabalho + tábua no meio, 2 tábuas embaixo.\n"
- "- A Measuring Tape copia uma construção sua: clique em dois cantos opostos e agache + clique para salvar como planta.\n"
+ "- A Trena copia uma construção sua: clique em dois cantos opostos e agache + clique para salvar como planta.\n"
  "- Esmeraldas: venda a colheita para os villagers fazendeiros.",
  [ob("read", "Ler esta quest")],
  [it(B("construction_desk")), it(B("measuring_tape")), it(M("emerald"), 16), xp(150)],
