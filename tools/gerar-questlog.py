@@ -72,7 +72,7 @@ quest("main", "c1_builders", "Construtora da Vila", B("construction_desk"),
  "1. Coloque a Mesa de Obras no chão. A casa vai ser construída atrás dela.\n"
  "2. Clique na mesa e escolha a planta com as setas. Um holograma mostra onde a casa vai ficar. Dá para girar e mover.\n"
  "3. A aba Materiais mostra o que falta. Coloque os materiais nos espaços da mesa (funil também serve).\n"
- "4. clique em Contratar para pagar em esmeraldas: 1 a cada 100 blocos, mais 2 por pedreiro. Elas saem do inventário primeiro e depois da mesa.\n"
+ "4. Clique em Contratar para pagar em esmeraldas: 1 a cada 100 blocos, mais 2 por pedreiro. Elas saem do inventário primeiro e depois da mesa.\n"
  "5. Os pedreiros aparecem, limpam o terreno e constroem bloco por bloco. Se faltar material, eles esperam você colocar mais.\n\n"
  "Dicas:\n"
  "- Outra mesa: 3 papéis em cima, tábua + bancada de trabalho + tábua no meio, 2 tábuas embaixo.\n"
